@@ -1,0 +1,9 @@
+[theme]
+primaryColor        = "#18181B"   # near-black — buttons, active states
+backgroundColor     = "#FFFFFF"   # pure white main canvas
+secondaryBackgroundColor = "#F4F4F5"  # sidebar + inputs
+textColor           = "#18181B"
+font                = "sans serif"
+
+[server]
+headless = true

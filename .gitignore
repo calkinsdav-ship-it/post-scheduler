@@ -1,0 +1,21 @@
+# Credentials & tokens — never commit these
+.claude/skills/post/client_secrets.json
+.claude/skills/post/token.json
+.claude/skills/post/tiktok_credentials.json
+.claude/skills/post/tiktok_token.json
+.claude/skills/post/config.json
+
+# Post history (personal data)
+posts/
+
+# Temp files
+/tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
